@@ -1,0 +1,44 @@
+# Chrome DevTools Protocol
+websockets>=12.0
+pychrome>=0.2.4
+
+# Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+
+# JSON Processing
+jsonlines>=4.0.0
+
+# Natural Language Processing (for analysis)
+nltk>=3.8.0
+textblob>=0.17.0
+
+# Date/Time Utilities
+python-dateutil>=2.8.2
+
+# HTTP Requests
+requests>=2.31.0
+
+# CLI Argument Parsing
+argparse>=1.4.0
+
+# Logging
+colorlog>=6.7.0
+
+# Configuration
+python-dotenv>=1.0.0
+
+# Data Validation
+pydantic>=2.0.0
+
+# Progress Bars
+tqdm>=4.66.0
+
+# Testing (optional)
+pytest>=7.4.0
+pytest-cov>=4.1.0
+
+# Code Quality (optional)
+black>=23.7.0
+flake8>=6.1.0
+mypy>=1.5.0
