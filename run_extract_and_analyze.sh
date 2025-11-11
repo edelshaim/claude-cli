@@ -356,6 +356,9 @@ analyze_tweets() {
 # ============================================================================
 
 main() {
+    # Setup environment first (creates logs directory)
+    mkdir -p "$BASE_DIR"/{data,logs}
+
     log_info "========================================="
     log_info "X List Scraper & Analyzer"
     log_info "========================================="
@@ -363,8 +366,7 @@ main() {
     log_info "Log file: $LOG_FILE"
     echo
 
-    # Setup and validation
-    setup_environment
+    # Input validation
     validate_inputs
     check_prerequisites || exit 1
 
